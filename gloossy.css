@@ -894,11 +894,29 @@ main {
 
 .team-grid {
     text-align: center;
-    padding: 40px 30px;
+    /* padding: 40px 30px; */
     color: white;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
+}
+
+@media screen and (max-width:700px) {
+    .team-grid {
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width:400px) {
+    .team-grid {
+
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 }
 
 
